@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+plain/
+*.key
+.env
+# private answers never belong here
+answers/
+# only their encrypted form may be committed
+sittings/
+# built by work/page/build.py
+work/page/index.html
+predictions*.jsonl

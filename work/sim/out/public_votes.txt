@@ -1,0 +1,3 @@
+files 514 rows 256660 strict pairs with this question 1854 different prompts 496
+{'Animals & creatures': 361, 'Buildings & architecture': 397, 'Furniture & household objects': 373, 'Instruments & tools': 365, 'Vehicles': 358}
+three kinds of the plan (props = furniture + tools) 1493

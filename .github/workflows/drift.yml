@@ -1,0 +1,16 @@
+# Free check: was a locked page or an old log line edited? See work/tools/check_locks.py
+name: drift
+on: push
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - env:
+          BEFORE: ${{ github.event.before }}
+        run: python3 work/tools/check_locks.py --since "$BEFORE"

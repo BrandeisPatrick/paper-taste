@@ -1,0 +1,10 @@
+1 | Do our judges work on people whose picks are public? | own picks teach more than the crowd's, on 17 people | step
+2 | Do drafts of one thing differ enough to have a favourite? | "can't tell" on under 25% | step
+3 | Is Pat's taste steady? | the same pick on 40 of 60, days later | step
+4 | Has any judge learned something general? | right on 55% of pairs from themes it never saw | step
+5 | Does the judge predict Pat on new things? | 120 of 200, and ahead of the best simple judge | gate
+6 | Can our small training move the generator at all? | 67 to 79% wins on a goal a program can measure | step
+7 | Are the judge's favourites Pat's favourites too? | Pat takes them 52 times of 80 | step
+8 | Does the training survive a judge that makes mistakes? | 60% wins on the measurable goal | step
+9 | Does Pat like the trained generator's work better? | 52 of 80, against each of three rivals | gate
+10 | What caused it, and does every number hold? | recomputed by a fresh agent | step

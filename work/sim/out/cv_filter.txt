@@ -1,0 +1,3 @@
+signal 0.0 mean [0.503 0.501] passes 55%: [0.084 0.071] (better of two, single)
+signal 0.4 mean [0.58  0.578] passes 55%: [0.822 0.801] (better of two, single)
+signal 0.7 mean [0.653 0.651] passes 55%: [0.998 0.998] (better of two, single)

@@ -1,0 +1,64 @@
+seed 41
+=== A. ONE PERSON, three comparisons with n pairs each (exact sign tests, family error 5%). chance in % to pass comparison 1 / 2 / 3
+   1 = trained against untrained, 2 = trained against the same rules in the prompt, 3 = trained against best-of-N by the same judge
+   true (0.5, 0.5, 0.5) n=80: fixed order 4.5 / 0.2 / 0.0 (any false claim 4.5); Holm 1.6 / 1.7 / 1.7 (4.9); uncorrected any false claim 13.0
+   true (0.5, 0.5, 0.5) n=100: fixed order 4.6 / 0.2 / 0.0 (any false claim 4.6); Holm 1.1 / 1.1 / 1.1 (3.3); uncorrected any false claim 12.9
+   true (0.5, 0.5, 0.5) n=120: fixed order 4.3 / 0.2 / 0.0 (any false claim 4.3); Holm 1.2 / 1.2 / 1.1 (3.4); uncorrected any false claim 12.2
+   true (0.5, 0.5, 0.5) n=160: fixed order 4.8 / 0.2 / 0.0 (any false claim 4.8); Holm 1.6 / 1.6 / 1.6 (4.7); uncorrected any false claim 13.7
+   true (0.5, 0.5, 0.5) n=200: fixed order 3.8 / 0.1 / 0.0 (any false claim 3.8); Holm 1.4 / 1.5 / 1.4 (4.2); uncorrected any false claim 11.0
+   true (0.65, 0.5, 0.5) n=80: fixed order 85.6 / 3.9 / 0.2 (any false claim 3.9); Holm 72.1 / 1.7 / 1.6 (3.2); uncorrected any false claim 9.1
+   true (0.65, 0.5, 0.5) n=100: fixed order 91.2 / 4.1 / 0.2 (any false claim 4.1); Holm 77.2 / 1.7 / 1.5 (3.1); uncorrected any false claim 8.5
+   true (0.65, 0.5, 0.5) n=120: fixed order 94.6 / 4.0 / 0.2 (any false claim 4.0); Holm 85.4 / 1.8 / 1.7 (3.3); uncorrected any false claim 8.1
+   true (0.65, 0.5, 0.5) n=160: fixed order 98.6 / 4.8 / 0.2 (any false claim 4.8); Holm 95.8 / 2.4 / 2.3 (4.6); uncorrected any false claim 9.4
+   true (0.65, 0.5, 0.5) n=200: fixed order 99.4 / 3.9 / 0.1 (any false claim 3.9); Holm 98.2 / 2.1 / 2.0 (4.0); uncorrected any false claim 7.4
+   true (0.65, 0.6, 0.5) n=80: fixed order 85.4 / 47.0 / 2.2 (any false claim 2.2); Holm 72.7 / 37.0 / 2.5 (2.5); uncorrected any false claim 4.7
+   true (0.65, 0.6, 0.5) n=100: fixed order 91.5 / 56.8 / 2.4 (any false claim 2.4); Holm 79.7 / 44.6 / 2.5 (2.5); uncorrected any false claim 4.2
+   true (0.65, 0.6, 0.5) n=120: fixed order 94.8 / 64.8 / 2.7 (any false claim 2.7); Holm 87.3 / 53.3 / 2.9 (2.9); uncorrected any false claim 4.2
+   true (0.65, 0.6, 0.5) n=160: fixed order 98.7 / 80.1 / 3.9 (any false claim 3.9); Holm 96.8 / 71.2 / 4.1 (4.1); uncorrected any false claim 4.9
+   true (0.65, 0.6, 0.5) n=200: fixed order 99.5 / 85.8 / 3.3 (any false claim 3.3); Holm 98.7 / 79.0 / 3.5 (3.5); uncorrected any false claim 3.9
+   true (0.65, 0.6, 0.55) n=80: fixed order 85.5 / 47.1 / 10.3 (any false claim -); Holm 72.7 / 38.4 / 14.0 (-); uncorrected any false claim -
+   true (0.65, 0.6, 0.55) n=100: fixed order 91.4 / 57.3 / 13.7 (any false claim -); Holm 80.2 / 46.5 / 16.8 (-); uncorrected any false claim -
+   true (0.65, 0.6, 0.55) n=120: fixed order 94.9 / 65.0 / 17.0 (any false claim -); Holm 88.0 / 55.5 / 20.5 (-); uncorrected any false claim -
+   true (0.65, 0.6, 0.55) n=160: fixed order 98.7 / 80.2 / 27.5 (any false claim -); Holm 97.0 / 73.6 / 30.8 (-); uncorrected any false claim -
+   true (0.65, 0.6, 0.55) n=200: fixed order 99.5 / 85.6 / 30.9 (any false claim -); Holm 98.9 / 80.6 / 33.9 (-); uncorrected any false claim -
+   true (0.7, 0.62, 0.55) n=80: fixed order 97.8 / 67.1 / 14.4 (any false claim -); Holm 94.1 / 52.8 / 16.1 (-); uncorrected any false claim -
+   true (0.7, 0.62, 0.55) n=100: fixed order 99.3 / 75.8 / 18.1 (any false claim -); Holm 97.5 / 63.6 / 19.8 (-); uncorrected any false claim -
+   true (0.7, 0.62, 0.55) n=120: fixed order 99.8 / 82.2 / 21.6 (any false claim -); Holm 99.2 / 72.9 / 23.1 (-); uncorrected any false claim -
+   true (0.7, 0.62, 0.55) n=160: fixed order 100.0 / 92.2 / 32.4 (any false claim -); Holm 100.0 / 87.8 / 33.5 (-); uncorrected any false claim -
+   true (0.7, 0.62, 0.55) n=200: fixed order 100.0 / 95.3 / 34.5 (any false claim -); Holm 100.0 / 92.6 / 35.4 (-); uncorrected any false claim -
+   true (0.6, 0.58, 0.52) n=80: fixed order 54.7 / 22.1 / 2.0 (any false claim -); Holm 36.6 / 24.7 / 4.2 (-); uncorrected any false claim -
+   true (0.6, 0.58, 0.52) n=100: fixed order 62.4 / 29.2 / 2.7 (any false claim -); Holm 40.6 / 27.5 / 4.3 (-); uncorrected any false claim -
+   true (0.6, 0.58, 0.52) n=120: fixed order 67.8 / 34.4 / 3.2 (any false claim -); Holm 49.1 / 32.9 / 5.2 (-); uncorrected any false claim -
+   true (0.6, 0.58, 0.52) n=160: fixed order 81.3 / 52.3 / 6.7 (any false claim -); Holm 68.6 / 50.7 / 8.7 (-); uncorrected any false claim -
+   true (0.6, 0.58, 0.52) n=200: fixed order 86.1 / 59.4 / 6.7 (any false claim -); Holm 77.0 / 57.1 / 8.7 (-); uncorrected any false claim -
+   true (0.6, 0.65, 0.6) n=80: fixed order 54.7 / 46.9 / 25.5 (any false claim -); Holm 41.6 / 74.1 / 41.5 (-); uncorrected any false claim -
+   true (0.6, 0.65, 0.6) n=100: fixed order 62.5 / 57.0 / 35.4 (any false claim -); Holm 51.4 / 82.5 / 51.2 (-); uncorrected any false claim -
+   true (0.6, 0.65, 0.6) n=120: fixed order 68.1 / 64.5 / 43.8 (any false claim -); Holm 60.4 / 89.8 / 60.1 (-); uncorrected any false claim -
+   true (0.6, 0.65, 0.6) n=160: fixed order 81.2 / 80.0 / 65.2 (any false claim -); Holm 78.2 / 97.7 / 78.5 (-); uncorrected any false claim -
+   true (0.6, 0.65, 0.6) n=200: fixed order 86.1 / 85.7 / 73.9 (any false claim -); Holm 84.4 / 99.2 / 84.4 (-); uncorrected any false claim -
+=== B. SEVERAL RATERS see the same briefs. spread of taste between raters sd .5, between briefs sd .5 (logit). false pass at 50% | power at 58/60/62/65%
+   sd raters 0.5: 5 raters x 40 briefs = 200 taps: pooled count 16.0 | 61.3 73.2 82.2 92.5; by rater 6.3 | 32.0 42.2 51.1 68.5; by rater and brief 4.5 | 27.9 38.9 48.2 65.8
+   sd raters 0.5: 8 raters x 40 briefs = 320 taps: pooled count 17.3 | 73.5 84.8 93.0 98.1; by rater 5.9 | 46.8 60.5 71.9 88.2; by rater and brief 4.6 | 43.1 56.8 69.3 86.8
+   sd raters 0.5: 10 raters x 30 briefs = 300 taps: pooled count 17.2 | 73.3 86.1 93.2 98.5; by rater 6.9 | 49.6 65.7 79.5 91.7; by rater and brief 4.8 | 43.6 61.8 75.0 89.9
+   sd raters 0.5: 12 raters x 40 briefs = 480 taps: pooled count 18.8 | 84.2 93.3 97.7 99.8; by rater 6.6 | 61.3 76.9 89.3 97.1; by rater and brief 4.5 | 56.4 72.8 86.6 96.3
+   sd raters 0.5: 16 raters x 30 briefs = 480 taps: pooled count 16.6 | 85.7 93.2 97.4 99.8; by rater 7.0 | 70.0 82.5 91.3 98.6; by rater and brief 4.5 | 61.8 77.1 88.1 97.8
+   sd raters 0.5: 20 raters x 20 briefs = 400 taps: pooled count 16.6 | 82.5 92.0 96.8 99.4; by rater 9.1 | 69.5 82.6 92.0 98.4; by rater and brief 5.5 | 58.1 75.0 87.0 96.9
+   sd raters 0.5: 20 raters x 40 briefs = 800 taps: pooled count 21.0 | 93.3 97.8 99.5 100.0; by rater 8.1 | 78.8 92.0 97.5 99.8; by rater and brief 4.9 | 71.5 87.8 95.7 99.5
+   sd raters 0.5: 30 raters x 20 briefs = 600 taps: pooled count 19.2 | 89.6 96.3 99.0 99.9; by rater 11.0 | 80.6 92.3 97.7 99.7; by rater and brief 5.1 | 66.7 83.0 93.8 99.1
+   sd raters 0.25: 5 raters x 40 briefs = 200 taps: pooled count 9.5 | 66.4 79.1 89.7 97.4; by rater 6.2 | 47.2 62.1 75.8 89.5; by rater and brief 2.4 | 37.1 52.7 68.2 86.4
+   sd raters 0.25: 8 raters x 40 briefs = 320 taps: pooled count 11.0 | 78.3 91.6 97.3 99.7; by rater 7.8 | 65.9 83.2 92.1 98.5; by rater and brief 4.0 | 56.8 77.1 88.4 97.6
+   sd raters 0.25: 10 raters x 30 briefs = 300 taps: pooled count 11.2 | 79.2 91.3 97.0 99.5; by rater 7.6 | 68.8 85.2 93.3 99.0; by rater and brief 4.0 | 57.3 78.2 89.6 97.9
+   sd raters 0.25: 12 raters x 40 briefs = 480 taps: pooled count 12.8 | 89.5 96.8 99.4 100.0; by rater 7.9 | 82.0 93.3 98.2 100.0; by rater and brief 4.2 | 74.6 88.9 96.9 99.8
+   sd raters 0.25: 16 raters x 30 briefs = 480 taps: pooled count 12.4 | 90.6 97.1 99.1 100.0; by rater 9.5 | 85.7 95.2 98.6 99.9; by rater and brief 4.4 | 74.8 89.8 96.4 99.7
+   sd raters 0.25: 20 raters x 20 briefs = 400 taps: pooled count 13.9 | 85.3 94.4 98.5 99.9; by rater 10.9 | 81.1 92.3 97.2 99.8; by rater and brief 4.9 | 66.0 82.9 92.8 99.1
+   sd raters 0.25: 20 raters x 40 briefs = 800 taps: pooled count 15.1 | 96.8 99.3 100.0 100.0; by rater 9.8 | 93.8 98.6 99.9 100.0; by rater and brief 4.2 | 86.9 96.7 99.5 100.0
+   sd raters 0.25: 30 raters x 20 briefs = 600 taps: pooled count 15.2 | 90.2 97.7 99.4 100.0; by rater 13.3 | 88.1 96.9 99.1 100.0; by rater and brief 4.5 | 72.7 88.5 96.4 99.7
+=== C. ONE PERSON, 120 pairs, fewer briefs than pairs (briefs differ, sd .5 / 1 on the logit scale). false pass: plain count, by brief; power at 65% by brief
+   120 briefs x 1: sd 0.5: 3.9, 3.9; 94.9 | sd 1.0: 4.0, 4.0; 94.6
+   60 briefs x 2: sd 0.5: 4.8, 5.2; 94.6 | sd 1.0: 5.5, 5.0; 92.4
+   30 briefs x 4: sd 0.5: 5.7, 5.1; 92.0 | sd 1.0: 8.2, 5.0; 84.9
+   15 briefs x 8: sd 0.5: 7.1, 4.8; 86.2 | sd 1.0: 12.4, 5.1; 70.1
+
+real	0m43.115s
+user	0m14.086s
+sys	0m0.785s
