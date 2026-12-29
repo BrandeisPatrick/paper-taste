@@ -12,3 +12,4 @@ One line per run, also failed ones. Only add, never edit. Everything so far ran 
 | 28 Dec 2026 | plan | Public votes on 3D objects counted again with a script that is kept | `public_votes.py` | $0 | 1,493 pairs of the three kinds, as before |
 | 28 Dec 2026 | plan | What more picks would bring (proposal only) | `more_data.py 600`, invented effects | $0 | `plan/MORE_DATA.md` |
 | 28 Dec 2026 | plan | Built the hand-over data set, checked it after a fresh download, takeover test by a fresh agent, rebuilt with the fixes | scripts and check in the data set itself | $0 | All checks pass after the fixes |
+| 29 Dec 2026 | plan | Added four newer answers of Pat to the hand-over data set, rebuilt it from the raw copies | build and check scripts in the data set itself | $0 | 1,043 answers, 759 usable. The older 1,039 are unchanged, all checks pass |

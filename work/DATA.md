@@ -1,14 +1,14 @@
 # Data: what exists and where it lives
 
-State of 28 December 2026. **No data of this study itself exists yet:** no assets, no sittings, no answers of Pat. Checksums are the first 16 characters of SHA-256.
+State of 29 December 2026. **No data of this study itself exists yet:** no assets, no sittings, no answers of Pat. Checksums are the first 16 characters of SHA-256.
 
 ## Start here: the hand-over data set, Hugging Face, `BrandeisPatrick/paper-taste-data` (private)
 
-Everything the study can use today, cleaned, in one format, with the pictures. Built on 28 December 2026 from the archive below and from the pages Pat answered on. 106 MB. Its README explains every field, how far to trust each answer, the rules and what is missing. `python scripts/check.py` there tests a download. A fresh agent tested the takeover; the 13 faults it found are fixed or stated there. Split Pat's answers by `split_group`, never by name.
+Everything the study can use today, cleaned, in one format, with the pictures. Built on 28 December 2026 from the archive below and from the pages Pat answered on; four answers added on 29 December. 105 MB. Its README explains every field, how far to trust each answer, the rules and what is missing. `python scripts/check.py` there tests a download. A fresh agent tested the takeover; the 13 faults it found are fixed or stated there. Split Pat's answers by `split_group`, never by name.
 
 | Part | Rows | Use |
 |---|---|---|
-| Pat's answers of 25 to 28 December on Mythos designs | 1,039, of them 755 usable with pictures: 322 clean, 209 with care, 224 weak | **testing only,** checkpoint 5, never before the judge is locked |
+| Pat's answers of 25 to 28 December on Mythos designs | 1,043, of them 759 usable with pictures: 322 clean, 211 with care, 226 weak | **testing only,** checkpoint 5, never before the judge is locked |
 | Public votes on 3D objects, with four views of each object | 1,493 pairs, 1,824 objects | **testing only** |
 | Public votes on AI pictures, one line per vote, without the pictures | 21,082 votes | checkpoint 1 and the crowd judge only |
 | Published criteria for 3D quality, word for word | 5, of them 3 fit grey clay | **teaching** |
@@ -36,7 +36,7 @@ Only Pat's account can open it. Its README explains each folder, its `SHA256SUMS
 | `review-notes/` | Reports of the critics and of the handover tests | 11 | 86 kB |
 | `old-plans/` | The plan with pictures, the source of the methods page | 2 | 41 kB |
 | `validation/` | Raw output of the recheck of the first blind evaluation. Shows single answers | 1 | 1 kB |
-| `newer_picks/` | Pat's picks on Mythos monsters and cards after 26 December 2026. 489 rows from 38 messages, 96 of them on 3D monsters. **Testing only:** an AI, mostly Claude, made the designs. None was given blind, and in 415 rows Claude's own recommendation was on the page. 26 picks of 26 and 27 December are missing | 10 | 390 kB |
+| `newer_picks/` | Pat's picks on Mythos monsters and cards after 26 December 2026. 493 rows from 39 messages, 96 of them on 3D monsters. **Testing only:** an AI, mostly Claude, made the designs. None was given blind, and in 419 rows Claude's own recommendation was on the page. 26 picks of 26 and 27 December are missing. Read up to 29 December; Pat's main chat can't be opened by an agent | 10 | 390 kB |
 | `sealed-old-taste-notes/` | The notes of the old study and its whole branch, the only known copy: the branch was no longer on GitHub on the evening of 28 December 2026. **Never teaches. Whoever builds or tests a judge doesn't read it before the lock** | 25 | 4.8 MB |
 | `sealed-raw-pages/` | The pages behind Pat's picks as they were, input of the data set. They show Claude's advice and marks of AI viewers. **Same rules** | 2 | 114 MB |
 

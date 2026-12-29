@@ -1,6 +1,6 @@
 # Handoff
 
-Rewritten at the end of every checkpoint, and whenever the state changes. **Last change: 28 December 2026.**
+Rewritten at the end of every checkpoint, and whenever the state changes. **Last change: 29 December 2026.**
 
 ## Where we are
 
